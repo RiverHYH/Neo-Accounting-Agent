@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local secrets — never commit real values
+.env.*
+!.env.example
+*.env
+secrets.*
+!secrets.example.*
+credentials*.json
+service-account*.json
+*.pem
+*.key
