@@ -1,0 +1,2 @@
+# X-Project Utility Modules are independently implemented and maintained as YangDevUtils
+YangDevUtils @ https://github.com/RiverHYH/YangDevUtils/releases/download/1.0.0/yangdevutils-1.0.0-py3-none-any.whl
