@@ -232,3 +232,5 @@ credentials*.json
 service-account*.json
 *.pem
 *.key
+# Memory for Coding Agent
+MEMORY.md
