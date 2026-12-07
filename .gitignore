@@ -228,3 +228,6 @@ MEMORY.md
 
 # Local VS Code Setting
 .vscode/
+
+# Model Weightings
+backends/model/BGE
