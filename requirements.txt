@@ -1,2 +1,9 @@
 # X-Project Utility Modules are independently implemented and maintained as YangDevUtils
 YangDevUtils @ https://github.com/RiverHYH/YangDevUtils/releases/download/1.0.0/yangdevutils-1.0.0-py3-none-any.whl
+openai>=1.0.0
+
+# Vector database / local embeddings
+faiss-cpu>=1.7.4
+FlagEmbedding>=1.2.0
+numpy>=1.24
+pandas>=2.0
