@@ -149,16 +149,6 @@ activemq-data/
 # SageMath parsed files
 *.sage.py
 
-# Environments
-.env
-.envrc
-.venv
-env/
-venv/
-ENV/
-env.bak/
-venv.bak/
-
 # Conda environments
 conda-meta/
 
@@ -232,5 +222,9 @@ credentials*.json
 service-account*.json
 *.pem
 *.key
+
 # Memory for Coding Agent
 MEMORY.md
+
+# Local VS Code Setting
+.vscode/
